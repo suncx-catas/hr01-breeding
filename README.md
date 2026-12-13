@@ -6,6 +6,8 @@ English | [中文](README_CN.md)
 **Target Journal:** *Horticulture Research*  
 **Version:** HR-01 V11 (2026-06-18)
 
+> ⚠️ **Coordinate under verification — ABC1K7 locus:** The Chr5 ~20 Mb coordinate cited here is under verification and should not be cited as settled. A candidate locus at Chr5 ~44.4 Mb (COCNU_11G011440) is being checked; no conclusion has been reached.
+
 ## Highlights
 
 - **Forward–Reverse Analytical Framework:** Retrospectively interrogates 42 years of empirical perennial crop breeding simplifications using modern multi-omics evidence.
