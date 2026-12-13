@@ -41,7 +41,7 @@
 
 ## 数据获取
 
-本仓库仅含手稿与图文件；源数据与分析脚本不在本仓库内，尚待存入（https://palm.suncx.top 可用性未核实）。MetaboLights 尚无登录号（pending）。2026-12-13 经提交者 NCBI Submission Portal 账号核实：BioProject PRJNA1477953（"Transcriptomic profiling of coconut endosperm development across three cultivars reveals decanalization of flavonoid pathway during dwarf cultivar domestication"）为作者上传的 RNA-seq 数据——27 个样本（W5/W6/CK × TP1/TP2/TP3 × 3 个生物学重复；NovaSeq 6000 双端 150 bp，约 6 Gb/样本；BioSample SAMN60825199–SAMN60825225；SRA run SRR39650742–SRR39650768）——目前处于 embargo 状态（to be released），计划 2027-12-31 公开释放；在此之前公开检索不到属正常。此前将此登录号描述为“genomic data”有误；其为胚乳 RNA-seq 数据。
+本仓库仅含手稿与图文件；源数据与分析脚本不在本仓库内，尚待存入（2026-12-13 核查：palm.suncx.top 可达，但目前仅托管 THESEUS 工具与 17 物种 PPR 全谱，未托管本研究的源数据与分析脚本；相关材料入仓后将更新此声明）。MetaboLights 尚无登录号（pending）。2026-12-13 经提交者 NCBI Submission Portal 账号核实：BioProject PRJNA1477953（"Transcriptomic profiling of coconut endosperm development across three cultivars reveals decanalization of flavonoid pathway during dwarf cultivar domestication"）为作者上传的 RNA-seq 数据——27 个样本（W5/W6/CK × TP1/TP2/TP3 × 3 个生物学重复；NovaSeq 6000 双端 150 bp，约 6 Gb/样本；BioSample SAMN60825199–SAMN60825225；SRA run SRR39650742–SRR39650768）——目前处于 embargo 状态（to be released），计划 2027-12-31 公开释放；在此之前公开检索不到属正常。此前将此登录号描述为“genomic data”有误；其为胚乳 RNA-seq 数据。
 
 ## 许可协议
 
